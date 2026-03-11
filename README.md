@@ -1,54 +1,36 @@
-This implementation guide provides a comprehensive roadmap for building the Company Registration & Verification Module with Node.js and React.js. The JWT authentication system with 90-day validity ensures secure session management, while Firebase handles email/password and SMS OTP verification. Cloudinary integration enables efficient image storage, and PostgreSQL maintains normalized data with proper relationships.
+# Bluestock Company Registration Form
 
-The modular architecture, comprehensive testing strategy, and detailed documentation ensure a high-quality, scalable solution that meets all requirements outlined in the warm-up assignment. Good luck with your implementation!
+A complete company registration and verification module with multi-step form, email/phone verification, and profile management.
 
+## 🚀 Features
 
-Node.js + React.js JWT Authentication Implementation Guide
-Based on your warm-up assignment requirements, here's a comprehensive implementation guide that combines the project specifications with JWT authentication best practices.
+- User Registration with Email/Password
+- Mobile OTP Verification (Firebase)
+- Email Verification
+- JWT Authentication (90 days validity)
+- Multi-step Company Registration Form
+- Company Profile Dashboard
+- Profile Editing & Settings
+- Image Upload (Logo & Banner) with Cloudinary
+- Responsive Design with Material UI
 
-Project Architecture Overview
-https://loizenai.com/wp-content/uploads/2020/11/Reactjs-Nodejs-Jwt-Authentication-without-Redux-using-Axios-and-LocalStorage.png
+## 🛠️ Tech Stack
 
-System Architecture Diagram
-https://loizenai.com/wp-content/uploads/2020/11/Overall-Diagram-Reactjs-JWT-Authentication.png
+### Frontend
+- React 19 with Vite
+- Redux Toolkit for state management
+- Material UI for components
+- React Hook Form for form handling
+- Firebase for authentication
+- TanStack Query for API calls
+- React Router for navigation
 
-The application follows a clean architecture with:
+### Backend
+- Node.js with Express
+- PostgreSQL 15
+- JWT for authentication
+- Cloudinary for image storage
+- Firebase Admin SDK
+- Express Validator for validation
 
-Frontend: React.js 19 with Vite, Redux Toolkit, Material-UI
-
-Backend: Node.js 20.x with Express, PostgreSQL 15
-
-External Services: Firebase Auth, Cloudinary Storage
-
-Authentication: JWT tokens with 90-day validity
-
-JWT Authentication Flow
-https://loizenai.com/wp-content/uploads/2020/11/Reactjs-Node-Jwt-Authentication-Working-Process-Diagram.png
-
-Authentication Phases:
-1. User Registration Flow
-text
-Frontend → Backend → Firebase → PostgreSQL → JWT Generation
-User submits registration form with email, password, full name, gender, mobile
-
-Firebase handles email/password authentication
-
-SMS OTP sent via Firebase for mobile verification
-
-Email verification link sent via Firebase
-
-User data stored in PostgreSQL with verification flags
-
-2. User Login Flow
-text
-Frontend → Backend → Firebase Auth → JWT → LocalStorage/Redux
-User credentials verified via Firebase
-
-JWT token generated with 90-day validity
-
-Token stored in Redux Toolkit and localStorage
-
-Token included in subsequent API requests via Authorization header
-
-Frontend Implementation Details
-https://loizenai.com/wp-content/uploads/2020/11/Reactjs-Node-JWT-Authentication-Layer-Diagram.png
+## 📁 Project Structure
